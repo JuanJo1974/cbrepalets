@@ -1,0 +1,9 @@
+{
+  "name": "gestor_palets",
+  "version": "1.0.0",
+  "description": "Pallet manager web app",
+  "private": true,
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}
